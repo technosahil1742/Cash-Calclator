@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="27"
+        android:translateY="27">
+        <!-- Rotated Green Note behind -->
+        <path
+            android:fillColor="#047857"
+            android:pathData="M 4,14 L 46,10 L 50,40 L 8,44 Z" />
+        <!-- Main Note front -->
+        <path
+            android:fillColor="#10B981"
+            android:pathData="M 6,12 L 48,12 C 50.2,12 52,13.8 52,16 L 52,42 C 52,44.2 50.2,46 48,46 L 6,46 C 3.8,46 2,44.2 2,42 L 2,16 C 2,13.8 3.8,12 6,12 Z" />
+        <!-- Inner Border -->
+        <path
+            android:fillColor="#065F46"
+            android:pathData="M 8,15 L 46,15 C 47.1,15 48,15.9 48,17 L 48,41 C 48,42.1 47.1,43 46,43 L 8,43 C 6.9,43 6,42.1 6,41 L 6,17 C 6,15.9 6.9,15 8,15 Z" />
+        <!-- Center Gold Emblem -->
+        <path
+            android:fillColor="#F59E0B"
+            android:pathData="M 27,21 C 31.4,21 35,24.6 35,29 C 35,33.4 31.4,37 27,37 C 22.6,37 19,33.4 19,29 C 19,24.6 22.6,21 27,21 Z" />
+        <!-- Rupee Symbol In Center -->
+        <path
+            android:fillColor="#FEF3C7"
+            android:pathData="M 24,24 L 30,24 M 24,26.5 L 29,26.5 M 24,24 L 26.5,24 C 28,24 28,26.5 26.5,26.5 L 24,26.5 L 24,27.5 L 28.5,33"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <!-- Calc Grid Dots -->
+        <path
+            android:fillColor="#A7F3D0"
+            android:pathData="M 12,20 A 1.5,1.5 0 1,1 12,17 A 1.5,1.5 0 1,1 12,20 Z M 12,30 A 1.5,1.5 0 1,1 12,27 A 1.5,1.5 0 1,1 12,30 Z M 12,40 A 1.5,1.5 0 1,1 12,37 A 1.5,1.5 0 1,1 12,40 Z M 42,20 A 1.5,1.5 0 1,1 42,17 A 1.5,1.5 0 1,1 42,20 Z M 42,30 A 1.5,1.5 0 1,1 42,27 A 1.5,1.5 0 1,1 42,30 Z M 42,40 A 1.5,1.5 0 1,1 42,37 A 1.5,1.5 0 1,1 42,40 Z" />
+    </group>
+</vector>
