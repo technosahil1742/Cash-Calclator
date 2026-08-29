@@ -71,13 +71,11 @@ fun CashCalculatorTheme(
     val view = LocalView.current
     if (!view.isInEditMode) {
         SideEffect {
-            val activity = view.context as? Activity
-            activity?.window?.let { window ->
-                window.statusBarColor = Slate950.toArgb()
-                window.navigationBarColor = Slate950.toArgb()
-                WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = false
-                WindowCompat.getInsetsController(window, view).isAppearanceLightNavigationBars = false
-            }
+            val window = (view.context as Activity).window
+            window.statusBarColor = Slate950.toArgb()
+            window.navigationBarColor = Slate950.toArgb()
+            WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = false
+            WindowCompat.getInsetsController(window, view).isAppearanceLightNavigationBars = false
         }
     }
 
