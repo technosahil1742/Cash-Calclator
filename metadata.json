@@ -1,0 +1,6 @@
+{
+  "name": "CASH CALCULATOR BY SAHIL",
+  "description": "Professional Cash Management, Indian Denomination Counter, Billing, Khata Ledger, and Calculator app by SAHIL (@Heart_hacker_gkp).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
